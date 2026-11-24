@@ -166,6 +166,7 @@ RETIRED (Legacy) und werden nie wiederverwendet; kein früheres `[x]` gab es zu 
   Farbschema, Deckkraft, Testmodus-Schalter; „Standard wiederherstellen“ behält Runs und Bestzeiten
 - [ ] PT-CHRON-051 Sprache Englisch: Texte im Bericht wechseln sofort
 - [ ] PT-CHRON-052 `/pchron` blendet den Bericht ein/aus; `show`, `hide`, `reset`; `end`/`abort` ohne Run → „Es
+- [ ] PT-CHRON-078 Addon-Liste (Esc → AddOns): PaTiChronicle zeigt das gelbe Buch-Icon statt „?“
   läuft kein Run.“; `version` → 0.2.0; `/pchron xyz` → Hilfe
 
 

@@ -4,6 +4,7 @@
 ## Notes-deDE: Jeder Run erzählt eine Geschichte: Dungeon-Chronik mit Run-Bericht, Bestzeiten und Erfolgen
 ## Author: PaTi
 ## Version: 0.2.0
+## IconTexture: Interface\AddOns\PaTiChronicle\Media\icon
 ## SavedVariablesPerCharacter: PaTiChronicleDB
 
 Shared\Shared.xml

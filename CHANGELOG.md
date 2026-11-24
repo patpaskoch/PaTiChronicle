@@ -2,6 +2,7 @@
 
 Format: `## [Unreleased]` / `## [x.y.z] - YYYY-MM-DD` with Added, Changed, Fixed, Removed, Known Issues.
 ### Added
+- Addon list icon (`Media/icon.tga`, open book; owner 2026-11-24).
 - Group result, tab **Contribution** (redesign step 9, after the probe 2026-10-19): damage, healing, interrupts and
   dispels per member and for the group, from WoW's own damage meter (`C_DamageMeter`, read only, never reset). Its
   values are secret during a fight, so every session is read after the fight; a run that ends in combat gets its
